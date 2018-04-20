@@ -5,4 +5,4 @@ Min hemsida skall vara en online pizzabeställningssida. Den skall ha en startsi
 3. Betalningssida - Skall ha inputs var man skall skriva in sina bankuppgifter.
 
 ## **Domskript** 
-På skapsidan skall det från början bara finnas en pizza utan något på. När en användare 
+På skapsidan skall det från början bara finnas en pizza utan något på. När en användare väljer olika pålägg skall de komma fram på pizzan. Detta skall funka med hjälp av domskript. 
