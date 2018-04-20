@@ -1,0 +1,2 @@
+## **Idébeskrivning**
+Min hemsida skall vara en online pizzabeställningssida. Den skall ha en startsida, en sida var man skapar sin pizza och en betalningssida. Den sidan som man skapar sin pizza på skall funka på så sätt att det finns en pizza i mitten och beroende på vad man väljer så ser pizzan annorlunda ut.
